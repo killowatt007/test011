@@ -1,0 +1,10 @@
+{
+  "name": "bs/dl_client-receipt",
+  "type": "bs-module",
+  "version": "1.0.0",
+  "autoload": {
+    "psr-4": {
+      "BS\\DL\\Modules\\Client\\Receipt\\": "src"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+$color-primary: #3c50e0;
+$color-error: #dc3545;
+$color-success: #3da745;
+$color-warning: #f79008;
+
+$color-primary-hover: mix($color-primary, #000, 85%);
+$color-error-hover: mix($color-error, #000, 85%);
+$color-success-hover: mix($color-success, #000, 85%);
+$color-warning-hover: mix($color-warning, #000, 85%);
+
+$color-error-light: #fff2f0;
+$color-success-light: #f6ffed;
+
+$color-dark: #1c2434;

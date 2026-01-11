@@ -1,0 +1,144 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The skeleton application for the Laravel framework.",
+    "keywords": ["laravel", "framework"],
+    "license": "MIT",
+
+    "repositories": [
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/bs/composer-installer.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/bs/core.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/core.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/dashboard.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/client.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/client-receipt.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/client-dp-accruals-period.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/client-dp-change-status.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/client-report-balances-sheet.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/client-report-reconciliation.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/request.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/accrual.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/payment.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/note.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/bank-loading-registry.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/building.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/settings-system.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/settings-staff.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/settings-registry-format.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/settings-catalog-street.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/settings-catalog-payment-method.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/settings-catalog-rate.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/journal-event.git"},
+        {"type": "git", "url": "ssh://git@host.docker.internal:222/dl/notification.git"}
+    ],
+
+    "require": {
+        "php": "^8.2",
+        "barryvdh/laravel-dompdf": "^3.1",
+        "composer/installers": "*",
+        "inertiajs/inertia-laravel": "^2.0",
+        "laravel/framework": "^11.31",
+        "laravel/sanctum": "^4.0",
+        "laravel/tinker": "^2.9",
+        "maatwebsite/excel": "^3.1",
+        "oomphinc/composer-installers-extender": "*",
+        "simplesoftwareio/simple-qrcode": "^4.2",
+        "tightenco/ziggy": "^2.0",
+
+        "bs/composer-installer": "1.0.0",
+        "bs/core": "1.0.0",
+        "bs/dl_core": "1.0.0",
+        "bs/dl_dashboard": "1.0.0",
+        "bs/dl_client": "1.0.0",
+        "bs/dl_client-receipt": "1.0.0",
+        "bs/dl_client-dp-accruals-period": "1.0.0",
+        "bs/dl_client-dp-change-status": "1.0.0",
+        "bs/dl_client-report-balances-sheet": "1.0.0",
+        "bs/dl_client-report-reconciliation": "1.0.0",
+        "bs/dl_request": "1.0.0",
+        "bs/dl_accrual": "1.0.0",
+        "bs/dl_payment": "1.0.0",
+        "bs/dl_note": "1.0.0",
+        "bs/dl_bank-loading-registry": "1.0.0",
+        "bs/dl_building": "1.0.0",
+        "bs/dl_settings-system": "1.0.0",
+        "bs/dl_settings-staff": "1.0.0",
+        "bs/dl_settings-registry-format": "1.0.0",
+        "bs/dl_settings-catalog-street": "1.0.0",
+        "bs/dl_settings-catalog-payment-method": "1.0.0",
+        "bs/dl_settings-catalog-rate": "1.0.0",
+        "bs/dl_journal-event": "1.0.0",
+        "bs/dl_notification": "1.0.0"
+    },
+
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "laravel/breeze": "^2.3",
+        "laravel/pail": "^1.1",
+        "laravel/pint": "^1.13",
+        "laravel/sail": "^1.26",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.1",
+        "pestphp/pest": "^3.7",
+        "pestphp/pest-plugin-laravel": "^3.1"
+    },
+
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi",
+            "@php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\"",
+            "@php artisan migrate --graceful --ansi"
+        ],
+        "dev": [
+            "Composer\\Config::disableProcessTimeout",
+            "npx concurrently -c \"#93c5fd,#c4b5fd,#fb7185,#fdba74\" \"php artisan serve\" \"php artisan queue:listen --tries=1\" \"php artisan pail --timeout=0\" \"npm run dev\" --names=server,queue,logs,vite"
+        ]
+    },
+
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "bs/composer-installer": true,
+            "composer/installers": true,
+            "oomphinc/composer-installers-extender": true,
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

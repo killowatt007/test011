@@ -1,0 +1,132 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "lib": [
+            "DOM",
+            "DOM.Iterable",
+            "ESNext"
+        ],
+        "types": [
+            "vite/client"
+        ],
+        "allowJs": true,
+        "skipLibCheck": true,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "strict": true,
+        "forceConsistentCasingInFileNames": true,
+        "module": "ESNext",
+        "moduleResolution": "Node",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "jsx": "react-jsx",
+        "baseUrl": ".",
+        "paths": {
+            "@/*": [
+                "resources/js/*"
+            ],
+            "ziggy-js": [
+                "./vendor/tightenco/ziggy"
+            ],
+            "@bs/core/*": [
+                "modules/bs/core/src/resources/js/*"
+            ],
+            "@dl/accrual/*": [
+                "modules/dl/accrual/src/resources/js/*"
+            ],
+            "@dl/bank-loading-registry/*": [
+                "modules/dl/bank-loading-registry/src/resources/js/*"
+            ],
+            "@dl/building/*": [
+                "modules/dl/building/src/resources/js/*"
+            ],
+            "@dl/client-dp-accruals-period/*": [
+                "modules/dl/client-dp-accruals-period/src/resources/js/*"
+            ],
+            "@dl/client-dp-change-status/*": [
+                "modules/dl/client-dp-change-status/src/resources/js/*"
+            ],
+            "@dl/client-receipt/*": [
+                "modules/dl/client-receipt/src/resources/js/*"
+            ],
+            "@dl/client-report-balances-sheet/*": [
+                "modules/dl/client-report-balances-sheet/src/resources/js/*"
+            ],
+            "@dl/client-report-reconciliation/*": [
+                "modules/dl/client-report-reconciliation/src/resources/js/*"
+            ],
+            "@dl/client/*": [
+                "modules/dl/client/src/resources/js/*"
+            ],
+            "@dl/core/*": [
+                "modules/dl/core/src/resources/js/*"
+            ],
+            "@dl/dashboard/*": [
+                "modules/dl/dashboard/src/resources/js/*"
+            ],
+            "@dl/journal-event/*": [
+                "modules/dl/journal-event/src/resources/js/*"
+            ],
+            "@dl/note/*": [
+                "modules/dl/note/src/resources/js/*"
+            ],
+            "@dl/notification/*": [
+                "modules/dl/notification/src/resources/js/*"
+            ],
+            "@dl/payment/*": [
+                "modules/dl/payment/src/resources/js/*"
+            ],
+            "@dl/request/*": [
+                "modules/dl/request/src/resources/js/*"
+            ],
+            "@dl/settings-catalog-payment-method/*": [
+                "modules/dl/settings-catalog-payment-method/src/resources/js/*"
+            ],
+            "@dl/settings-catalog-rate/*": [
+                "modules/dl/settings-catalog-rate/src/resources/js/*"
+            ],
+            "@dl/settings-catalog-street/*": [
+                "modules/dl/settings-catalog-street/src/resources/js/*"
+            ],
+            "@dl/settings-registry-format/*": [
+                "modules/dl/settings-registry-format/src/resources/js/*"
+            ],
+            "@dl/settings-staff/*": [
+                "modules/dl/settings-staff/src/resources/js/*"
+            ],
+            "@dl/settings-system/*": [
+                "modules/dl/settings-system/src/resources/js/*"
+            ]
+        }
+    },
+    "include": [
+        "resources/js/**/*",
+        "modules/bs/core/src/resources/js/**/*",
+        "modules/dl/accrual/src/resources/js/**/*",
+        "modules/dl/bank-loading-registry/src/resources/js/**/*",
+        "modules/dl/building/src/resources/js/**/*",
+        "modules/dl/client-dp-accruals-period/src/resources/js/**/*",
+        "modules/dl/client-dp-change-status/src/resources/js/**/*",
+        "modules/dl/client-receipt/src/resources/js/**/*",
+        "modules/dl/client-report-balances-sheet/src/resources/js/**/*",
+        "modules/dl/client-report-reconciliation/src/resources/js/**/*",
+        "modules/dl/client/src/resources/js/**/*",
+        "modules/dl/core/src/resources/js/**/*",
+        "modules/dl/dashboard/src/resources/js/**/*",
+        "modules/dl/journal-event/src/resources/js/**/*",
+        "modules/dl/note/src/resources/js/**/*",
+        "modules/dl/notification/src/resources/js/**/*",
+        "modules/dl/payment/src/resources/js/**/*",
+        "modules/dl/request/src/resources/js/**/*",
+        "modules/dl/settings-catalog-payment-method/src/resources/js/**/*",
+        "modules/dl/settings-catalog-rate/src/resources/js/**/*",
+        "modules/dl/settings-catalog-street/src/resources/js/**/*",
+        "modules/dl/settings-registry-format/src/resources/js/**/*",
+        "modules/dl/settings-staff/src/resources/js/**/*",
+        "modules/dl/settings-system/src/resources/js/**/*"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}

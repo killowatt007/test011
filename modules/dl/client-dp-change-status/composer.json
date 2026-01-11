@@ -1,0 +1,10 @@
+{
+  "name": "bs/dl_client-dp-change-status",
+  "type": "bs-module",
+  "version": "1.0.0",
+  "autoload": {
+    "psr-4": {
+      "BS\\DL\\Modules\\Client\\DP\\ChangeStatus\\": "src"
+    }
+  }
+}
